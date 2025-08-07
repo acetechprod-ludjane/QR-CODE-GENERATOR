@@ -1,6 +1,6 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "QR Generator",
+  "name": "QR Code Generator - Fast & Free",
   "icons": [
     {
       "src": "favicon.ico",
@@ -20,6 +20,9 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#228B22",
+  "background_color": "#ffffff",
+  "description": "Fast and free QR code generator with customizable colors and sizes",
+  "categories": ["utilities", "productivity"],
+  "lang": "en-US"
 }
